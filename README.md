@@ -1,5 +1,7 @@
 # JinNebel — Lean 4 formalisation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24805380.svg)](https://doi.org/10.5281/zenodo.24805380)
+
 Formal proof, in Lean 4 with Mathlib, of the unimodality conjecture of Jin and Nebel, following the note
 *Unimodality of (1+q^n) times a Gaussian binomial coefficient: a proof of the Jin–Nebel conjecture*
 (Yassine Smara, 2026),

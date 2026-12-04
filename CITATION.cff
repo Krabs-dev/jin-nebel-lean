@@ -14,6 +14,8 @@ abstract: >-
   coefficient and [j]_q = 1 + q + ... + q^(j-1). The finite computations of the proof are
   checked by the Lean kernel (no native_decide).
 license: Apache-2.0
+doi: 10.5281/zenodo.24805380
+repository-code: "https://github.com/Krabs-dev/jin-nebel-lean"
 date-released: 2026-12-04
 keywords:
   - Lean 4
