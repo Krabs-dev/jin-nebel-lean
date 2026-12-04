@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this formalisation, please cite it as below."
+title: "JinNebel: Lean 4 formalisation of a proof of the Jin–Nebel unimodality conjecture"
+type: software
+authors:
+  - family-names: Smara
+    given-names: Yassine
+    orcid: "https://orcid.org/0009-0004-2148-2202"
+abstract: >-
+  Lean 4 (Mathlib) proof of the conjecture of E. Y. Jin and M. E. Nebel (Proc. Amer.
+  Math. Soc. 143 (2015), 5027-5042, Section 7): for m >= n >= 1, the polynomial
+  (1 + q^n) [m, n-1]_q is unimodal when n is odd, and (1 + q^n) [j]_q [m, n-1]_q is
+  unimodal for every even j >= 2 when n is even, where [m, k]_q is the Gaussian binomial
+  coefficient and [j]_q = 1 + q + ... + q^(j-1). The finite computations of the proof are
+  checked by the Lean kernel (no native_decide).
+license: Apache-2.0
+date-released: 2026-12-04
+keywords:
+  - Lean 4
+  - Mathlib
+  - unimodality
+  - Gaussian binomial coefficients
+  - q-binomial coefficients
+  - formal verification
